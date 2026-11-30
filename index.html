@@ -29,6 +29,14 @@
   dl { display:grid; grid-template-columns:max-content 1fr; gap:8px 20px; }
   dt { font-weight:600; }
   dd { color:var(--muted); }
+  figure { margin-top:16px; }
+  .frame { position:relative; aspect-ratio:16/9; background:#000; border-radius:8px; overflow:hidden; }
+  .frame iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+  figcaption { font-size:.88rem; margin-top:6px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:0 14px; }
+  .steam { display:block; width:100%; height:190px; border:0; margin-top:16px; }
+  .title + .title { border-top:1px solid var(--line); margin-top:22px; padding-top:18px; }
+  h4 { font-size:1.1rem; }
   footer { color:var(--muted); font-size:.9rem; border-top:1px solid var(--line); margin-top:40px; padding:22px 0 40px; }
   @media (max-width:560px) { h1 { font-size:2rem; } dl { grid-template-columns:1fr; gap:2px; } dd { margin-bottom:10px; } }
 </style>
@@ -56,6 +64,12 @@
         <li>Create items, environmental interactions and foundational systems with designers, with extensive Gameplay Ability System work</li>
         <li>Take features from ideation to shipping on a 4-month seasonal cycle</li>
       </ul>
+      <div class="grid">
+        <figure><div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/KOUCSub3ymg" title="Chapter 6 Season 3 trailer" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><figcaption><a href="https://www.youtube.com/watch?v=KOUCSub3ymg">Chapter 6 Season 3 trailer</a></figcaption></figure>
+        <figure><div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/Tv2zM8jI4gU" title="Chapter 7 Season 1 trailer" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><figcaption><a href="https://www.youtube.com/watch?v=Tv2zM8jI4gU">Chapter 7 Season 1 trailer</a></figcaption></figure>
+        <figure><div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/O4PFmJkedWc" title="Chapter 7 Season 3 trailer" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><figcaption><a href="https://www.youtube.com/watch?v=O4PFmJkedWc">Chapter 7 Season 3 trailer</a></figcaption></figure>
+      </div>
+      <a class="more" href="https://www.fortnite.com/">Fortnite &rarr;</a>
     </article>
 
     <article>
@@ -67,7 +81,9 @@
         <li>Found and fixed performance issues, improving performance by 10 ms across the board</li>
         <li>Managed a team of 4 programmers and Early Access milestones and hotfixes</li>
       </ul>
-      <a class="more" href="https://store.steampowered.com/app/1371690/GRAVEN/">View on Steam &rarr;</a>
+      <figure><div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/Ju3VLm1xs20" title="GRAVEN Early Access launch trailer (3D Realms)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><figcaption><a href="https://www.youtube.com/watch?v=Ju3VLm1xs20">GRAVEN Early Access launch trailer (3D Realms)</a></figcaption></figure>
+      <iframe class="steam" src="https://store.steampowered.com/widget/1371690/" title="GRAVEN on Steam" loading="lazy"></iframe>
+      <a class="more" href="https://store.steampowered.com/app/1371690/">GRAVEN on Steam &rarr;</a>
     </article>
 
     <article>
@@ -77,7 +93,9 @@
         <li>Wrote core systems and fixed major bugs on a tight vertical slice schedule to secure funding</li>
         <li>Provided additional support and bug fixing on a shared codebase</li>
       </ul>
-      <a class="more" href="https://store.steampowered.com/app/1733240/Phantom_Fury/">View on Steam &rarr;</a>
+      <figure><div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/2mueZea98Zg" title="Phantom Fury PC launch trailer (3D Realms)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><figcaption><a href="https://www.youtube.com/watch?v=2mueZea98Zg">Phantom Fury PC launch trailer (3D Realms)</a></figcaption></figure>
+      <iframe class="steam" src="https://store.steampowered.com/widget/1733240/" title="Phantom Fury on Steam" loading="lazy"></iframe>
+      <a class="more" href="https://store.steampowered.com/app/1733240/">Phantom Fury on Steam &rarr;</a>
     </article>
 
     <article>
@@ -87,11 +105,26 @@
         <li>Built multiplayer movement, combat and player customization, including REST API integration</li>
         <li>Created high-performance ECS weapon, projectile and explosive systems</li>
       </ul>
+      <figure><div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/53ubR1B8Ktw" title="My projects reel (2020)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><figcaption><a href="https://www.youtube.com/watch?v=53ubR1B8Ktw">My projects reel (2020)</a></figcaption></figure>
     </article>
 
     <article>
       <h3>Other shipped titles</h3>
-      <p>[omni-dissonance] &middot; Tostchu &middot; Super Buff HD</p>
+      <div class="title"><h4>[omni-dissonance]</h4>
+      <figure><div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/bKWQ0OPH22c" title="[omni-dissonance] official trailer" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><figcaption><a href="https://www.youtube.com/watch?v=bKWQ0OPH22c">[omni-dissonance] official trailer</a></figcaption></figure>
+      <iframe class="steam" src="https://store.steampowered.com/widget/4105120/" title="[omni-dissonance] on Steam" loading="lazy"></iframe>
+      <a class="more" href="https://store.steampowered.com/app/4105120/">[omni-dissonance] on Steam &rarr;</a>
+      </div>
+      <div class="title"><h4>Tostchu</h4>
+      <figure><div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/P8B8_7sUYNE" title="Tostchu release date trailer" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><figcaption><a href="https://www.youtube.com/watch?v=P8B8_7sUYNE">Tostchu release date trailer</a></figcaption></figure>
+      <iframe class="steam" src="https://store.steampowered.com/widget/2221500/" title="Tostchu on Steam" loading="lazy"></iframe>
+      <a class="more" href="https://store.steampowered.com/app/2221500/">Tostchu on Steam &rarr;</a>
+      </div>
+      <div class="title"><h4>Super Buff HD</h4>
+      <figure><div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/4zKj6rQvYik" title="Super Buff HD launch trailer" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><figcaption><a href="https://www.youtube.com/watch?v=4zKj6rQvYik">Super Buff HD launch trailer</a></figcaption></figure>
+      <iframe class="steam" src="https://store.steampowered.com/widget/1295220/" title="Super Buff HD on Steam" loading="lazy"></iframe>
+      <a class="more" href="https://store.steampowered.com/app/1295220/">Super Buff HD on Steam &rarr;</a>
+      </div>
     </article>
 
     <h2>Skills</h2>
@@ -103,7 +136,7 @@
     </dl>
   </main>
 
-  <footer>Game titles and trademarks belong to their respective owners. This is a personal portfolio.</footer>
+  <footer>Game titles and trademarks belong to their respective owners. Game trailers belong to their publishers and show the shipped games. This is a personal portfolio.</footer>
 </div>
 </body>
 </html>
